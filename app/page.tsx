@@ -246,7 +246,7 @@ export default function Home() {
             </div>
             <div className="booking-action">
               <a className="square-button booking-text-button" href={textKerriHref}>Text Kerri <span>→</span></a>
-              <small className="booking-gift-note">Gift Certificates Available</small>
+              <small className="booking-gift-note">GIFT CERTIFICATES AVAILABLE</small>
             </div>
           </div>
           <small className="booking-note">Text message is the preferred way to reach Kerri.</small>

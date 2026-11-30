@@ -48,6 +48,17 @@ const testimonials = [
     name: "Bill Philipps",
     role: "Psychic medium & author",
   },
+  {
+    quote: "Melissa is a genuine gift to this world, and her gift extends beyond the world we know. Simply magical!",
+    name: "Don Miguel Ruiz",
+    role: "Author of The Four Agreements",
+  },
+  {
+    quote: "Melissa is the best! Her gift is amazing. She was undeniably connecting with my mother, “Mama Cass” Elliot. Her banter, her wording, and the information she spoke of made me feel as though my mother was right there in the room with me. It’s an experience I’ll never forget.",
+    name: "Owen Elliot",
+    role: "Daughter of Cass Elliott of The Mamas & the Papas",
+    featured: true,
+  },
 ];
 
 export default function Home() {
@@ -193,8 +204,8 @@ export default function Home() {
           <div className="ornament-heading"><span /><h2>Kind words</h2><span /></div>
           <div className="testimonial-grid">
             {testimonials.map((testimonial) => (
-              <blockquote key={testimonial.name}>
-                <span className="quote-mark">“</span>
+              <blockquote key={testimonial.name} className={testimonial.featured ? "testimonial-featured" : undefined}>
+                <span className="quote-mark" aria-hidden="true">“</span>
                 <p>{testimonial.quote}</p>
                 <footer>
                   <strong>{testimonial.name}</strong>

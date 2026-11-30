@@ -244,7 +244,10 @@ export default function Home() {
               <span>What to include</span>
               <p>Text your <strong>name</strong> and a brief description of your <strong>request</strong>.</p>
             </div>
-            <a className="square-button booking-text-button" href={textKerriHref}>Text Kerri <span>→</span></a>
+            <div className="booking-action">
+              <a className="square-button booking-text-button" href={textKerriHref}>Text Kerri <span>→</span></a>
+              <small className="booking-gift-note">Gift Certificates Available</small>
+            </div>
           </div>
           <small className="booking-note">Text message is the preferred way to reach Kerri.</small>
         </div>
